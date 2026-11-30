@@ -1,4 +1,3 @@
-
 # Name: Paul Vincent M. Pavo
 # Section: IV-BSIT-B
 # Activity: P5 - Student Information File System
